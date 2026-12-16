@@ -7451,7 +7451,7 @@ Whereas  the standard Fourier transform is only localized in frequency, wavelets
         <oboInOwl:inSubset rdf:resource="http://edamontology.org/topics"/>
         <oboInOwl:inSubset>bioimaging</oboInOwl:inSubset>
         <rdfs:label>Digital histology</rdfs:label>
-        <skos:editorialNote>TODO clean up, decide what to do with all &quot;analysis&quot; topics. Recently this had &quot;Tissue image analysis&quot; but reverted for 1.0alpha. Used in BIII.</skos:editorialNote>
+        <skos:editorialNote>TODO clean up, decide what to do with all &quot;analysis&quot; topics. Recently this had label &quot;Tissue image analysis&quot; but reverted for 1.0alpha. Used in BIII.</skos:editorialNote>
     </owl:Class>
     
 
